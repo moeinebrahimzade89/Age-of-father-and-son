@@ -6,20 +6,30 @@ def AgeChack(Age):
             if  Age < 140 and Age >= -1 : break
     return Age
 
-while True:       
+def  is_int(Age):
+    
     try:
-        Father = int(input("Father's age:")); quit() if Father == -1 else None
-        Father = AgeChack(Father)
-        break
+        Age = int(Age)
+        return Age
+            
     except ValueError:
-        print("The entered age is not a number.")
-while True:
-    try:
-        Son = int(input("Son age:")); quit() if Son == -1 else None
-        Son = AgeChack(Son)
-        break
-    except ValueError:
-        print("The entered age is not a number.")
+        while True:
+            print("The entered age is not a number.")
+            Age =(input("Re-enter the Age's life:"))
+            try:
+                Age = int(Age)
+                return Age
+            except ValueError:
+                continue
+    
+Father = (input("Father's age:"))
+Father = is_int(Father)
+Father = AgeChack(Father)
+  
+Son = (input("Son's age:"))
+Son = is_int(Son)
+Son = AgeChack(Son)  
+    
 print("Age difference:{}".format(Father - Son))
         
     
