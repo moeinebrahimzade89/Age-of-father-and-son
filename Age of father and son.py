@@ -7,7 +7,6 @@ def AgeChack(Age):
     return Age
 
 def  is_int(Age):
-    
     try:
         Age = int(Age)
         return Age
