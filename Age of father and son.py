@@ -29,6 +29,6 @@ Son = (input("Son's age:"))
 Son = is_int(Son)
 Son = AgeChack(Son)  
     
-print("Age difference:{}".format(Father - Son))
+print(f"The difference between the father and son is {Father - Son} years.")
         
     
